@@ -19,6 +19,12 @@
       "displayName": "Allentown, Lehigh County, Pennsylvania, United States",
       "found": true
     },
+    "anchorage, ak": {
+      "lat": 61.2163129,
+      "lng": -149.894852,
+      "displayName": "Anchorage, Alaska, United States",
+      "found": true
+    },
     "arlington, va": {
       "lat": 38.8769326,
       "lng": -77.0893094,
@@ -263,6 +269,12 @@
       "lat": 25.7741566,
       "lng": -80.1935973,
       "displayName": "Miami, Miami-Dade County, Florida, United States",
+      "found": true
+    },
+    "milwaukee, wi": {
+      "lat": 43.0386475,
+      "lng": -87.9090751,
+      "displayName": "Milwaukee, Milwaukee County, Wisconsin, United States",
       "found": true
     },
     "minneapolis, mn": {
@@ -535,6 +547,12 @@
       "displayName": "Utica, Hinds County, Mississippi, United States",
       "found": true
     },
+    "washington, d.c.": {
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "displayName": "Washington, District of Columbia, United States",
+      "found": true
+    },
     "washington, d.c., dc": {
       "lat": 38.8950982,
       "lng": -77.0363849,
@@ -593,6 +611,12 @@
       "lat": 44.919896,
       "lng": -92.9339449,
       "displayName": "Woodbury, Washington County, Minnesota, United States",
+      "found": true
+    },
+    "woodbury, nj": {
+      "lat": 39.8381691,
+      "lng": -75.1526774,
+      "displayName": "Woodbury, Gloucester County, New Jersey, United States",
       "found": true
     },
     "wytheville, va": {

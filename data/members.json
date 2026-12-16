@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-16T09:49:29.594Z",
+  "generatedAt": "2026-12-16T12:17:03.861Z",
   "source": "local-csv",
   "members": [
     {
@@ -7,7 +7,7 @@
       "name": "505omatic",
       "kind": "place",
       "coverage": "Place-based",
-      "city": "Santa Fe",
+      "city": "Sante Fe",
       "state": "NM",
       "coords": {
         "lat": 35.687,
@@ -21,8 +21,8 @@
       "name": "Aging in America",
       "kind": "beat",
       "coverage": "National",
-      "city": "Washington",
-      "state": "DC",
+      "city": "Washington, D.C.",
+      "state": null,
       "coords": null,
       "coordSource": null,
       "url": "https://aginginamerica.news/"
@@ -169,8 +169,8 @@
       "name": "Capital Weather",
       "kind": "place",
       "coverage": "Place-based",
-      "city": "Washington",
-      "state": "DC",
+      "city": "Washington, D.C.",
+      "state": null,
       "coords": {
         "lat": 38.9072,
         "lng": -77.0369
@@ -353,8 +353,8 @@
       "name": "Ethiopique",
       "kind": "place",
       "coverage": "Place-based",
-      "city": "Washington, DC",
-      "state": "DC",
+      "city": "Washington, D.C.",
+      "state": null,
       "coords": {
         "lat": 38.9072,
         "lng": -77.0369
@@ -405,8 +405,8 @@
       "url": "https://www.futuretides.org/"
     },
     {
-      "id": "greater-purpose-media-canary-report",
-      "name": "Greater Purpose Media (Canary Report)",
+      "id": "the-canary-report",
+      "name": "The Canary Report",
       "kind": "place",
       "coverage": "Place-based",
       "city": "Denver",
@@ -416,7 +416,7 @@
         "lng": -104.9903
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://thecanary.report/"
     },
     {
       "id": "harvey-world-herald",
@@ -444,15 +444,15 @@
         "lng": -74.006
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://www.healthnationmedia.com/"
     },
     {
       "id": "hola-cultura",
       "name": "Hola Cultura",
       "kind": "place",
       "coverage": "Place-based",
-      "city": "Washington",
-      "state": "DC",
+      "city": "Washington, D.C.",
+      "state": null,
       "coords": {
         "lat": 38.9072,
         "lng": -77.0369
@@ -469,7 +469,7 @@
       "state": "NJ",
       "coords": null,
       "coordSource": null,
-      "url": null
+      "url": "https://www.inthewake.tv/"
     },
     {
       "id": "investigate-la",
@@ -553,7 +553,7 @@
         "lng": -77.5352
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://loudounforward.com/"
     },
     {
       "id": "mahalaya",
@@ -567,7 +567,7 @@
         "lng": -122.4194
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://www.mahalayasf.org/"
     },
     {
       "id": "margins-to-mainstream",
@@ -707,7 +707,7 @@
         "lng": -112.074
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://www.youtube.com/@pendientemigente-AZ"
     },
     {
       "id": "petaluma-voice",
@@ -799,7 +799,7 @@
       "state": "MI",
       "coords": null,
       "coordSource": null,
-      "url": null
+      "url": "https://www.weareravenous.com/"
     },
     {
       "id": "sainte-jean-weekly",
@@ -941,7 +941,7 @@
       "kind": "place",
       "coverage": "Place-based",
       "city": "Washington, D.C.",
-      "state": "DC",
+      "state": null,
       "coords": {
         "lat": 38.9072,
         "lng": -77.0369
@@ -1313,8 +1313,8 @@
       "url": null
     },
     {
-      "id": "witness-pa",
-      "name": "Witness PA",
+      "id": "witness",
+      "name": "Witness",
       "kind": "place",
       "coverage": "Place-based",
       "city": "Pittsburgh",
@@ -1324,7 +1324,7 @@
         "lng": -79.9959
       },
       "coordSource": "sheet",
-      "url": null
+      "url": "https://witness-stories.org/"
     },
     {
       "id": "woodbury-news-net",
@@ -1339,6 +1339,48 @@
       },
       "coordSource": "sheet",
       "url": "https://woodburynewsnet.org/"
+    },
+    {
+      "id": "anchorage-press",
+      "name": "Anchorage Press",
+      "kind": "place",
+      "coverage": "Place-based",
+      "city": "Anchorage",
+      "state": "AK",
+      "coords": {
+        "lat": 61.2163129,
+        "lng": -149.894852
+      },
+      "coordSource": "geocoded",
+      "url": "https://anchoragepress.com/"
+    },
+    {
+      "id": "urban-news-journal",
+      "name": "Urban News Journal",
+      "kind": "place",
+      "coverage": "Place-based",
+      "city": "Milwaukee",
+      "state": "WI",
+      "coords": {
+        "lat": 43.0386475,
+        "lng": -87.9090751
+      },
+      "coordSource": "geocoded",
+      "url": "https://urbannewsjournal.com/"
+    },
+    {
+      "id": "the-woodbury-warbler",
+      "name": "The Woodbury Warbler",
+      "kind": "place",
+      "coverage": "Place-based",
+      "city": "Woodbury",
+      "state": "NJ",
+      "coords": {
+        "lat": 39.8381691,
+        "lng": -75.1526774
+      },
+      "coordSource": "geocoded",
+      "url": "https://woodburywarbler.com/"
     }
   ]
 }
